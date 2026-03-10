@@ -22,5 +22,17 @@ const student2: Student = {
   isEnrolled: false,
   courses: [],
   scores: [],
-  info: ["Robiul", 21, false],
+  info: ["Abir", 21, false],
 };
+
+function displayStudent(student: Student): void {
+  console.log(`Name: ${student.name}`);
+  console.log(`Age: ${student.age}`);
+  console.log(`IsEnrolled: ${student.isEnrolled}`);
+  console.log(`Courses: ${student.courses}`);
+  console.log(`Scores: ${student.scores}`);
+  console.log(`Info: ${student.info}`);
+}
+
+displayStudent(student1);
+displayStudent(student2);
