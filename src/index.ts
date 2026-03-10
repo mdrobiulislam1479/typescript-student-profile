@@ -6,3 +6,21 @@ type Student = {
   scores: number[];
   info: [string, number, boolean];
 };
+
+const student1: Student = {
+  name: "Robiul",
+  age: 21,
+  isEnrolled: true,
+  courses: ["JavaScript", "TypeScript"],
+  scores: [90, 95],
+  info: ["Robiul", 21, true],
+};
+
+const student2: Student = {
+  name: "Abir",
+  age: 21,
+  isEnrolled: false,
+  courses: [],
+  scores: [],
+  info: ["Robiul", 21, false],
+};
